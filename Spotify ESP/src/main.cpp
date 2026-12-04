@@ -10,12 +10,12 @@
 TFT_eSPI tft = TFT_eSPI();
 
 //wifi and spotify info
-const char* WIFI_SSID     = "Gabmatt";
-const char* WIFI_PASSWORD = "mekk3n11";
+const char* WIFI_SSID     = "xxxxxxxxxxxxxxxxxxxxxxxxx";
+const char* WIFI_PASSWORD = "xxxxxxxxxxxxxxxxxxxxxxxxx";
 
-const char* CLIENT_ID     = "1f3722ce550641cea8200a52e26080f1";
-const char* CLIENT_SECRET = "6eff1c1880d84acea50032e33d07ffb8";
-const char* REFRESH_TOKEN = "AQC3iydmFFXd1EN-b9uYOb7hDdidGwViN32DUcTIoO9TkBQdGvLkImdv4Yh-sHRHIZWJY5IzD7lomRrK5H0kithJBxN8f-5s_gNx1aB5nVF3SpkYlUVox3pQ_aIN0QqbPa8";
+const char* CLIENT_ID     = "xxxxxxxxxxxxxxxxxxxxxxxxx";
+const char* CLIENT_SECRET = "xxxxxxxxxxxxxxxxxxxxxxxxx";
+const char* REFRESH_TOKEN = "xxxxxxxxxxxxxxxxxxxxxxxxx";
 // ======================================================
 
 Spotify sp(CLIENT_ID, CLIENT_SECRET, REFRESH_TOKEN);
